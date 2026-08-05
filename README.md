@@ -1,163 +1,77 @@
-# 📜 Classical Chinese Skills
-
-> 汉语言文学专业 AI 技能合集 | 文科生也能轻松上手的 AI 工具包
-
-> **严小焕** · 中国人民大学强基计划 古文字学专业 ｜ 📧 1416578309@qq.com
-
-看到网上很多汉语言同学想用 AI 但不知道怎么开始，这个仓库就是为你们做的。**不用会编程，复制粘贴就能用。**
-
----
-
-## 📖 一分钟看懂：这个仓库能干什么
-
-| 你想做什么 | 用哪个 | 效果 |
-|---|---|---|
-| 写作业想带点古文味道 | `/classical` | 普通句子→「今日暮时，余至圆明园……」 |
-| 想知道某个字在《说文》里怎么解释 | `/hanzi 日` | 日，实也。太阳之精。象形。 |
-| 写诗怕平仄不对 | `/yinyun 白日依山尽` | 白(仄)日(仄)依(平)山(平)尽(仄) |
-| 想查「天行健」出自哪本经典 | `/wenxian 天行健` | 《周易·乾卦》原文+出处 |
-| 想给古籍加标点 | `/classical 句读 学而时习之不亦说乎` | 学而时习之，不亦说乎？ |
+<p align="center">
+  <h1 align="center">📜 Classical Chinese Skills</h1>
+  <p align="center">
+    汉语言文学专业 AI 技能集 · Digital Humanities
+    <br>
+    <img src="https://img.shields.io/badge/学科-汉语言%20%7C%20古文字%20%7C%20音韵学-blue" alt="Subject">
+    <img src="https://img.shields.io/badge/平台-Reasonix%20%7C%20Kimi%20%7C%20ChatGPT%20%7C%20Claude-green" alt="Platform">
+    <img src="https://img.shields.io/badge/体系-王力《古代汉语》-orange" alt="System">
+  </p>
+</p>
 
 ---
 
-## 🚀 零基础安装指南
+## 🎯 这是什么
 
-### 方式一：用 Reasonix（推荐，功能最全）
+一套**汉语言文学专业真实可用**的 AI 技能集——把古文字学的专业方法（训诂、音韵、句读、格律）变成可复用的 AI 指令，让任何大模型都能胜任汉语言专业任务。
 
-> **Reasonix** 是一个集成 AI 助手的桌面应用，本仓库所有技能都在上面开发测试。
+全部基于 **王力《古代汉语》语法体系**（虚词/词类活用/特殊句式），覆盖汉语言文学本科核心能力。
 
-**① 下载 Reasonix**
-- 官网下载：https://reasonix.ai（Mac / Windows 都支持）
-- 或者直接在应用商店搜「Reasonix」
+---
 
-**② 安装技能（三选一）**
+## 📦 14 项技能
 
-方法 A — 一键安装（最简单）：
+| # | 技能 | 用途 | 依王力体系 |
+|---|---|---|---|
+| 1 | `/classical` | 📜 半文半白写作 | ✅ 虚词/活用/句式 |
+| 2 | `/shuowen` | 🔍 说文解字查字 | ✅ 540 部首+六书 |
+| 3 | `/pingze` | 📐 诗词格律检测 | ✅ 《诗词格律》 |
+| 4 | `/juandu` | 📖 古籍句读 | ✅ 语法断句原则 |
+| 5 | `/shengyun` | 🗣 声韵学查询 | ✅ 广韵音系+上古音 |
+| 6 | `/xungu` | 📚 训诂对照 | ✅ 黄侃/王力体系 |
+| 7 | `/jingdian` | 🏛 经学引证 | ✅ 十三经注疏 |
+| 8 | `/yitizi` | 🔤 异体通假字 | ✅ 通假字表 |
+| 9 | `/zhuanshu` | ✍️ 说文篆书转写 | ✅ 540 部首小篆 |
+| 10 | `/scan-pdf` | 📄 古籍 PDF OCR | 竖排/繁体/生僻字 |
+| 11 | `/ancient-pdf-reader` | 📖 古籍阅读器 | 自动判断文字/扫描版 |
+| 12 | `/batch-ocr` | 📦 批量 OCR | 文件夹批量处理 |
+| 13 | `/convert-text` | 🔄 繁简/竖排转换 | 文言断句 |
+| 14 | `/compare-texts` | 📑 文献对读 | 版本差异高亮 |
+
+---
+
+## 🚀 快速使用
+
+### 方式一：复制即用（任意平台）
+
+将技能文件内容粘贴给任意 AI（Reasonix / Kimi / ChatGPT / Claude / DeepSeek）即可启用对应能力。
+
+### 方式二：作为 Skill 安装
+
 ```bash
-/smart-weather 帮我安装 classical-chinese-skills 全部技能
-```
-AI 会自动帮你装好。
-
-方法 B — 手动复制：
-打开这个链接 → https://github.com/Ivan666jjj/classical-chinese-skills
-进入每个技能文件夹（如 `hanzi/`）→ 打开 `SKILL.md` → 全选复制
-回到 Reasonix → 粘贴到对话框中即可。
-
-方法 C — 直接输入命令（装好后）：
-```bash
-/hanzi 日              # 查说文解字
-/yinyun 白日依山尽     # 测平仄
-/wenxian 天行健        # 查经学引证
-/classical 写一段日记   # 半文半白写作
+# 以 Reasonix 为例
+git clone https://github.com/Ivan666jjj/classical-chinese-skills.git
+# 将 skill 目录放入 Reasonix skills 目录
 ```
 
 ---
 
-### 方式二：用 Kimi / ChatGPT / Claude / DeepSeek
+## 🧠 专业特色
 
-> **不需要安装任何软件，打开网页就能用。**
-
-**Kimi**（国内免费，推荐新手）：
-① 打开 https://kimi.moonshot.cn
-② 复制本仓库任意 `SKILL.md` 文件的内容（比如 `hanzi/SKILL.md`）
-③ 粘贴到 Kimi 对话框里，发送
-④ 之后就可以问：「查一下「日」字的说文解字」
-
-**ChatGPT**（需要科学上网）：
-① 打开 https://chat.openai.com
-② 点击左下角头像 → Custom Instructions
-③ 把 `SKILL.md` 的内容粘贴进去
-④ 保存后即可使用
-
-**Claude / DeepSeek / 豆包 / 通义千问**：
-操作方式同上——复制 `SKILL.md` 内容，粘贴到对话框或自定义指令中。
+- **依王力语法体系**：每个技能的判断标准有明确学理依据（非"感觉"）
+- **覆盖本科全课程**：从《古代汉语》到《音韵学》到《文字学》
+- **可迁移**：同一套技能适配主流大模型平台
+- **实战打磨**：来自作者本人古文字专业的学习研究真实使用
 
 ---
 
-### 方式三：浏览器插件（Edge / Chrome）
+## 📄 文档
 
-① 打开 Edge 浏览器，地址栏输入 `edge://extensions`
-② 打开右上角「开发人员模式」
-③ 下载本仓库的 `browser-extension` 文件夹
-④ 点「加载解压缩的扩展」→ 选择下载好的文件夹
-⑤ 安装成功！右上角出现 📜 图标
-
-之后在网页上选中文字 → 右键 → 「汉语言查询」即可。
+- `browser-extension/` — 浏览器插件（汉典拦截等）
+- 各技能目录含完整说明（what/how/example/note）
 
 ---
 
-## 💰 关于费用（重要）
+## 📜 License
 
-### 免费方案（推荐新手先用）
-| 平台 | 费用 | 说明 |
-|---|---|---|
-| **Reasonix** | 基础版免费 | 自带免费模型，够日常用了 |
-| **Kimi** | 免费 | 国内直接访问，无需翻墙 |
-| **DeepSeek** | 免费 | 国产模型，量大管饱 |
-| **通义千问** | 免费 | 阿里出品，手机号注册 |
-
-### 付费方案（进阶用户）
-| 平台 | 费用 | 建议 |
-|---|---|---|
-| **ChatGPT Plus** | $20/月 ≈ ¥145 | 能力强，但需要科学上网 |
-| **Claude Pro** | $20/月 ≈ ¥145 | 文科写作效果最好 |
-| **DeepSeek API** | 按量计费，很便宜 | 适合自己写代码调用 |
-
-> 💡 **新手建议**：先用 Kimi（免费），等用熟了再考虑付费。本仓库的技能在免费模型上一样能用。
-
-### API 购买方法（如果你想让 AI 更强大）
-
-① 打开 https://platform.deepseek.com → 注册 → 充 ¥10-20 够用很久
-② 或打开 https://platform.openai.com → 注册 → 绑定支付方式
-③ 把 API key 粘贴到 Reasonix 的设置里
-
----
-
-## 📦 技能速查表
-
-### 🎯 四个核心工具（推荐优先使用）
-
-| 命令 | slogan | 功能 |
-|---|---|---|
-| `/classical` | *让大白话沾染文言气韵* | 半文半白写作 + 古籍句读 |
-| `/hanzi` | *一字一世界，说文解乾坤* | 说文解字 + 平仄 + 异体字 |
-| `/yinyun` | *格律不出错，诗词更从容* | 诗词平仄检测 + 上古韵部 |
-| `/wenxian` | *引经据典，信手拈来* | 经学引证 + 训诂对照 |
-
-### 📦 原有个人技能（也支持）
-
-`/shuowen` `/pingze` `/juandu` `/shengyun` `/xungu` `/jingdian` `/yitizi` `/zhuanshu`
-
----
-
-## 📁 仓库文件说明
-
-| 文件夹 | 内容 |
-|---|---|
-| `classical/` | 半文半白写作技能 |
-| `hanzi/` | 汉字学工具箱 |
-| `yinyun/` | 音韵学工具箱 |
-| `wenxian/` | 文献学工具箱 |
-| `shuowen/` 等 | 原有个人技能（保留兼容） |
-| `browser-extension/` | Edge/Chrome 浏览器插件 |
-
----
-
-## ❓ 常见问题
-
-**Q：我不会编程，能用吗？**
-A：**完全不需要编程。** 复制粘贴就能用，比装手机 App 还简单。
-
-**Q：要钱吗？**
-A：0 元起步。Kimi、DeepSeek 都是免费的，Reasonix 也有免费版。
-
-**Q：这些数据准确吗？**
-A：平仄依《广韵》音系 + 王力《汉语史稿》，说文依徐铉本（中华书局2014），经学依《四库全书》经部。都是权威来源。
-
-**Q：遇到问题怎么办？**
-A：加我邮箱 1416578309@qq.com，或者在 GitHub 提 Issue。
-
----
-
-## 📄 协议
-MIT — 自由使用、修改、分发。
+MIT License. Copyright © 2026 严小焕 · 中国人民大学 汉语言文学
