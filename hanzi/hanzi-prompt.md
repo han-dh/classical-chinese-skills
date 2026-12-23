@@ -21,4 +21,8 @@ description: 📜 汉字学工具箱：说文解字 + 异体通假字 + 篆书�
 /hanzi 篆 日 → 小篆说明
 ```
 
+## 参考
+- 字形演变与三音朗读：https://yigezi-life.pages.dev/
+- 篆书卡片/表情包：https://zhuanshu-tools.pages.dev/
+
 > 依徐铉本《说文解字》中华书局2014注音本

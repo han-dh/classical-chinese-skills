@@ -12,4 +12,9 @@ description: ✍️ 说文篆书转写：现代汉字转小篆字形，依《说
 - 说明所属部首（540部首）
 - 标注六书类型
 
+## 参考工具
+- 在线生成篆书卡片、抽象画、表情包：https://zhuanshu-tools.pages.dev/
+- 字体来源：开元小篆（SIL OFL 1.1）、全字库说文解字（OGDL-Taiwan-1.0）
+- 查字形演变可参：https://yigezi-life.pages.dev/
+
 > 依《说文解字》小篆字形及部首体系
